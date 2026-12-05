@@ -27,16 +27,16 @@ further into a working two-button remote or switch interface.
 
 ## Computational Design
 
-| View      |                               Image                                |
-| :-------- | :----------------------------------------------------------------: |
-| Isometric | ![Isometric view](images/box_with_two_switches_isometric_view.JPG) |
-| Left      |      ![Left view](images/box_with_two_switches_left_view.JPG)      |
-| Right     |    ![Right view ](images/box_with_two_switches_right_view.JPG)     |
-| Back      |     ![Back view ](images/box_with_two_switches_back_view.JPG)      |
-| Front     |    ![Front view ](images/box_with_two_switches_front_view.JPG)     |
-| Top       |      ![Top view ](images/box_with_two_switches_top_view.JPG)       |
-| Bottom    |   ![Bottom view ](images/box_with_two_switches_bottom_view.JPG)    |
-| Section   |  ![Section view ](images/box_with_two_switches_section_view.JPG)   |
+| View      |                             Image                             |
+| :-------- | :-----------------------------------------------------------: |
+| Isometric | ![Isometric](images/box_with_two_switches_isometric_view.JPG) |
+| Left      |      ![Left](images/box_with_two_switches_left_view.JPG)      |
+| Right     |     ![Right](images/box_with_two_switches_right_view.JPG)     |
+| Back      |      ![Back](images/box_with_two_switches_back_view.JPG)      |
+| Front     |     ![Front](images/box_with_two_switches_front_view.JPG)     |
+| Top       |       ![Top](images/box_with_two_switches_top_view.JPG)       |
+| Bottom    |    ![Bottom](images/box_with_two_switches_bottom_view.JPG)    |
+| Section   |   ![Section](images/box_with_two_switches_section_view.JPG)   |
 
 ---
 
@@ -80,7 +80,7 @@ further into a working two-button remote or switch interface.
 
 ---
 
-## Applications [^1][^2]
+## Applications
 
 - Two-Device Wireless Key Fob
 - Wheelchair-Accessible Ramp Remote
@@ -115,7 +115,3 @@ taught on the tutorial. So, really grateful to them as well.
 ---
 
 ## References
-
-[^1]: [Chamberlain 2-Button Keychain Garage Door Remote](https://www.farmandfleet.com/products/1615082-chamberlain-2-button-keychain-garage-door-remote.html)
-
-[^2]: [Switches 101: Switches as Assistive Technology](https://cdci.w3.uvm.edu/blog/pedsprovt/switches-101-switches-as-assistive-technology/)
