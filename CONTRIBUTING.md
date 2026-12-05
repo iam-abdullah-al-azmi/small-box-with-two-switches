@@ -1,7 +1,7 @@
 # CONTRIBUTING
 
-If you find a bug or want to add new feature or features, please create a pull request. Then, clearly state what changes you want to perform.
+If you want to improve the design, please fork the repository and make necessary
+changes. Then, you can make a pull request, clearly mentioning what improvements
+you have completed and how it is justified considering real-life scenario.
 
-Thanks from the core of my heart!
-
-:)
+Thanks from the core of my heart, and have a nice day!

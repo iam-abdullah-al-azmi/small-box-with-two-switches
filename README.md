@@ -58,10 +58,10 @@ prototype using 3D printing technology was done.
 
 ## Feature Tree Image
 
-| No  |                                   Image                                   |
-| :-: | :-----------------------------------------------------------------------: |
-| 01  | ![First feature tree](images/box_with_two_switches_feature_tree_one.png)  |
-| 02  | ![Second feature tree](images/box_with_two_switches_feature_tree_two.png) |
+| No  |                               Image                                |
+| :-: | :----------------------------------------------------------------: |
+| 01  | ![Feature tree](images/box_with_two_switches_feature_tree_one.png) |
+| 02  | ![Feature tree](images/box_with_two_switches_feature_tree_two.png) |
 
 ## Applications
 
