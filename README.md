@@ -2,26 +2,19 @@
 
 ## Summary
 
-Small handheld boxes with one or two push switches are everywhere, from key-fob
-remotes that open a gate or a garage door to switch boxes that let people with
-limited mobility operate toys and computers. A good design for such a device has
-to feel comfortable in the hand, keep the switches easy to find and press, and
-look clean and finished.
+Small box with two switches are everywhere. A good design of the small box with
+two switches, electronic components and power source can be used as a on-off device
+in everyday life.
 
-This concept design prototype was inspired by a YouTube video. The model is a
-flat, rounded rectangular box with a dark lower shell and a lighter top cover.
-The cover is split into two panels of different tones, and each panel carries
-one round push switch set inside a raised rim, placed at opposite ends of the
-box. The top cover curves smoothly down over the edges and meets the dark shell
-along a flowing line. The feature tree shows that the body was built mainly from
-surfaces, which were lofted, filled, trimmed, and knitted together before being
-thickened into solid bodies. Keeping these curved surfaces smooth and continuous
-around the rounded corners was the main modeling challenge.
+This design therefore developed a prototype of the small box with two switches.
+The computational design was completed in the SolidWorks design software. No physical
+prototype using 3D printing technology was done.
 
-The box was developed as a computational model in SolidWorks. The views and the
-section view below show how the two-tone cover, the two switches, and the hollow
-shell come together. This prototype is a base concept design that can be developed
-further into a working two-button remote or switch interface.
+| No  | Images                                                        |
+| :-- | :------------------------------------------------------------ |
+| 01  | ![One](images/box_with_two_switches_inspiration_one.jpg)      |
+| 02  | ![Two](images/box_with_two_switches_inspiration_two.webp)     |
+| 03  | ![Three](images/box_with_two_switches_inspiration_three.avif) |
 
 ---
 
