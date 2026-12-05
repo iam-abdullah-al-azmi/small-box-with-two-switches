@@ -40,7 +40,7 @@ further into a working two-button remote or switch interface.
 
 ---
 
-## Software Used
+## Design Software
 
 | Purpose | Name                              |
 | :------ | :-------------------------------- |
