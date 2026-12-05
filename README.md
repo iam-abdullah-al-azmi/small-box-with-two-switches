@@ -16,8 +16,6 @@ prototype using 3D printing technology was done.
 | 02  | ![Two](images/box_with_two_switches_inspiration_two.webp)     |
 | 03  | ![Three](images/box_with_two_switches_inspiration_three.avif) |
 
----
-
 ## Computational Design
 
 | View      |                             Image                             |
@@ -31,15 +29,11 @@ prototype using 3D printing technology was done.
 | Bottom    |    ![Bottom](images/box_with_two_switches_bottom_view.JPG)    |
 | Section   |   ![Section](images/box_with_two_switches_section_view.JPG)   |
 
----
-
 ## Design Software
 
 | Purpose | Name                              |
 | :------ | :-------------------------------- |
 | Design  | SolidWorks 2024 (Student Version) |
-
----
 
 ## Feature Tree
 
@@ -62,8 +56,6 @@ prototype using 3D printing technology was done.
 | 15  | Cut Extrude      |
 | 16  | Mirror           |
 
----
-
 ## Feature Tree Image
 
 | No  |                                   Image                                   |
@@ -71,15 +63,11 @@ prototype using 3D printing technology was done.
 | 01  | ![First feature tree](images/box_with_two_switches_feature_tree_one.png)  |
 | 02  | ![Second feature tree](images/box_with_two_switches_feature_tree_two.png) |
 
----
-
 ## Applications
 
 - Two-Device Wireless Key Fob
 - Wheelchair-Accessible Ramp Remote
 - Assistive Switch Box for Switch-Adapted Toys
-
----
 
 ## Design Limitations
 
@@ -88,15 +76,11 @@ design considerations, including internal electronics and battery space, materia
 selection, usability, proper design specification, monetization, and feasibility,
 have not been included.
 
----
-
 ## Future Improvements
 
 The future design should consider the limitations mentioned above to make the current
 design fully functional and working. Moreover, including these might result in design
 parameter changes to adopt the components and devices.
-
----
 
 ## Acknowledgements
 
@@ -104,7 +88,5 @@ I am really grateful to SolidWorks for the opportunity of student version of
 their software by which I was able to create the design. A special thanks to
 EasyCAD YouTube channel. I actually tried to replicate the design that has been
 taught on the tutorial. So, really grateful to them as well.
-
----
 
 ## References
