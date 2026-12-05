@@ -1,4 +1,4 @@
-# A Two-Tone Rounded Box with Two Push Switches
+# Small Box with Two Switches
 
 ## Summary
 
