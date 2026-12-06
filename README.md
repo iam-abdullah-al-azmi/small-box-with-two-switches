@@ -8,7 +8,8 @@ in everyday life.
 
 This design therefore developed a prototype of the small box with two switches.
 The computational design was completed in the SolidWorks design software. No physical
-prototype using 3D printing technology was done.
+prototype was fabricated using any 3D printing technology including fused deposition
+modeling (FDM) or fused filament fabrication (FFF).
 
 |                    01                     |                    02                     |
 | :---------------------------------------: | :---------------------------------------: |
@@ -16,16 +17,16 @@ prototype using 3D printing technology was done.
 
 ## Computational Design
 
-| View      |                        Image                         |
-| :-------- | :--------------------------------------------------: |
+| View      | Image                                                |
+| :-------- | :--------------------------------------------------- |
 | Isometric | ![Isometric](images/design/views/isometric_view.JPG) |
-| Left      |      ![Left](images/design/views/left_view.JPG)      |
-| Right     |     ![Right](images/design/views/right_view.JPG)     |
-| Back      |      ![Back](images/design/views/back_view.JPG)      |
-| Front     |     ![Front](images/design/views/front_view.JPG)     |
-| Top       |       ![Top](images/design/views/top_view.JPG)       |
-| Bottom    |    ![Bottom](images/design/views/bottom_view.JPG)    |
-| Section   |   ![Section](images/design/views/section_view.JPG)   |
+| Left      | ![Left](images/design/views/left_view.JPG)           |
+| Right     | ![Right](images/design/views/right_view.JPG)         |
+| Back      | ![Back](images/design/views/back_view.JPG)           |
+| Front     | ![Front](images/design/views/front_view.JPG)         |
+| Top       | ![Top](images/design/views/top_view.JPG)             |
+| Bottom    | ![Bottom](images/design/views/bottom_view.JPG)       |
+| Section   | ![Section](images/design/views/section_view.JPG)     |
 
 ## Design Software
 
