@@ -10,24 +10,22 @@ This design therefore developed a prototype of the small box with two switches.
 The computational design was completed in the SolidWorks design software. No physical
 prototype using 3D printing technology was done.
 
-| No  | Images                                                        |
-| :-- | :------------------------------------------------------------ |
-| 01  | ![One](images/box_with_two_switches_inspiration_one.jpg)      |
-| 02  | ![Two](images/box_with_two_switches_inspiration_two.webp)     |
-| 03  | ![Three](images/box_with_two_switches_inspiration_three.avif) |
+|                    01                     |                    02                     |
+| :---------------------------------------: | :---------------------------------------: |
+| ![One](images/inspiration/image_one.avif) | ![Two](images/inspiration/image_two.webp) |
 
 ## Computational Design
 
-| View      |                             Image                             |
-| :-------- | :-----------------------------------------------------------: |
-| Isometric | ![Isometric](images/box_with_two_switches_isometric_view.JPG) |
-| Left      |      ![Left](images/box_with_two_switches_left_view.JPG)      |
-| Right     |     ![Right](images/box_with_two_switches_right_view.JPG)     |
-| Back      |      ![Back](images/box_with_two_switches_back_view.JPG)      |
-| Front     |     ![Front](images/box_with_two_switches_front_view.JPG)     |
-| Top       |       ![Top](images/box_with_two_switches_top_view.JPG)       |
-| Bottom    |    ![Bottom](images/box_with_two_switches_bottom_view.JPG)    |
-| Section   |   ![Section](images/box_with_two_switches_section_view.JPG)   |
+| View      |                        Image                         |
+| :-------- | :--------------------------------------------------: |
+| Isometric | ![Isometric](images/design/views/isometric_view.JPG) |
+| Left      |      ![Left](images/design/views/left_view.JPG)      |
+| Right     |     ![Right](images/design/views/right_view.JPG)     |
+| Back      |      ![Back](images/design/views/back_view.JPG)      |
+| Front     |     ![Front](images/design/views/front_view.JPG)     |
+| Top       |       ![Top](images/design/views/top_view.JPG)       |
+| Bottom    |    ![Bottom](images/design/views/bottom_view.JPG)    |
+| Section   |   ![Section](images/design/views/section_view.JPG)   |
 
 ## Design Software
 
@@ -58,10 +56,10 @@ prototype using 3D printing technology was done.
 
 ## Feature Tree Image
 
-| No  |                               Image                                |
-| :-: | :----------------------------------------------------------------: |
-| 01  | ![Feature tree](images/box_with_two_switches_feature_tree_one.png) |
-| 02  | ![Feature tree](images/box_with_two_switches_feature_tree_two.png) |
+| No  |                           Image                           |
+| :-: | :-------------------------------------------------------: |
+| 01  | ![Feature tree](images/design/feature_tree/image_one.png) |
+| 02  | ![Feature tree](images/design/feature_tree/image_two.png) |
 
 ## Applications
 
